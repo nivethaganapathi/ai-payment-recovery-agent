@@ -1,0 +1,185 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>AI Payment Recovery Agent</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <header>
+
+        <h1>🤖 AI Payment Recovery Agent</h1>
+
+        <p>
+            Voice-based payment recovery system
+        </p>
+
+    </header>
+
+
+    <!-- VOICE SECTION -->
+
+    <section class="voice-card">
+
+        <h2>🎤 Voice Input</h2>
+
+        <button id="startVoiceBtn">
+            🎤 Start Voice
+        </button>
+
+        <p id="voiceStatus">
+            Click "Start Voice" and speak your complete sentence.
+        </p>
+
+    </section>
+
+
+    <!-- CUSTOMER MESSAGE -->
+
+    <section>
+
+        <h2>Customer Message</h2>
+
+        <div class="message-box">
+
+            <p id="customerMessage">
+                Waiting for customer...
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- PAYMENT INFORMATION -->
+
+    <section>
+
+        <h2>Payment Information</h2>
+
+        <div class="details-grid">
+
+            <div class="detail">
+
+                <span>Payment Intent</span>
+
+                <strong id="paymentIntent">
+                    -
+                </strong>
+
+            </div>
+
+
+            <div class="detail">
+
+                <span>Transaction ID</span>
+
+                <strong id="transactionId">
+                    -
+                </strong>
+
+            </div>
+
+
+            <div class="detail">
+
+                <span>Customer</span>
+
+                <strong id="customerName">
+                    -
+                </strong>
+
+            </div>
+
+
+            <div class="detail">
+
+                <span>Amount</span>
+
+                <strong id="amount">
+                    -
+                </strong>
+
+            </div>
+
+
+            <div class="detail">
+
+                <span>Payment Method</span>
+
+                <strong id="paymentMethod">
+                    -
+                </strong>
+
+            </div>
+
+
+            <div class="detail">
+
+                <span>Status</span>
+
+                <strong id="paymentStatus">
+                    -
+                </strong>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- RECOVERY ACTION -->
+
+    <section>
+
+        <h2>Recovery Action</h2>
+
+        <div id="recoveryAction">
+
+            No recovery action yet.
+
+        </div>
+
+    </section>
+
+
+    <!-- AI RESPONSE -->
+
+    <section>
+
+        <h2>🤖 AI Agent Response</h2>
+
+        <div class="response-box">
+
+            <p id="agentResponse">
+                Waiting for response...
+            </p>
+
+        </div>
+
+    </section>
+
+</div>
+
+
+<!-- JAVASCRIPT -->
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
